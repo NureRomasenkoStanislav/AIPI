@@ -1,0 +1,82 @@
+{
+  "goal": "Порівняй Extract Method, Move Method і Introduce Parameter Object",
+  "step": 4,
+  "llm_calls": 4,
+  "actions_executed": 3,
+  "facts_gathered": {
+    "lookup_refactoring:extract_method": "ID: extract_method\nНазва: Extract Method (Extract Function)\nКатегорія: Composing Methods\nПроблема (коли застосовувати): Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\nМеханіка виконання: Створити новий метод із назвою, що розкриває намір коду, перенести туди виділений фрагмент і передати локальні змінні як параметри.\nЗворотний прийом: inline_method",
+    "lookup_refactoring:move_method": "ID: move_method\nНазва: Move Method (Move Function)\nКатегорія: Moving Features\nПроблема (коли застосовувати): Метод частіше звертається до полів і методів іншого класу, ніж до класу, у якому він оголошений (запах Feature Envy).\nМеханіка виконання: Оголосити метод у цільовому класі, перенести тіло з передачею потрібного контексту та делегувати виклик зі старого класу.\nЗворотний прийом: move_method",
+    "lookup_refactoring:introduce_parameter_object": "ID: introduce_parameter_object\nНазва: Introduce Parameter Object\nКатегорія: Data Clumps / Encapsulation\nПроблема (коли застосовувати): Група параметрів постійно передається разом у кілька методів або функцій (запах Data Clumps).\nМеханіка виконання: Створити окремий клас або структуру даних (DTO/record) для об'єднання групи параметрів і замінити ними список аргументів.\nЗворотний прийом: preserve_whole_object_or_inline_class"
+  },
+  "history": [
+    "Крок 1: Виконано lookup_refactoring({'technique': 'extract_method'}) -> отримано результат (392 символів).",
+    "Крок 2: Виконано lookup_refactoring({'technique': 'move_method'}) -> отримано результат (398 символів).",
+    "Крок 3: Виконано lookup_refactoring({'technique': 'introduce_parameter_object'}) -> отримано результат (426 символів).",
+    "Крок 4: Агент завершив роботу дією finish."
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "llm_calls_used": 1,
+      "observation_in": "ЦІЛЬ КОРИСТУВАЧА: Порівняй Extract Method, Move Method і Introduce Parameter Object\nПОТОЧНИЙ КРОК: 1 із 6 (викликів LLM: 0/8)\n\nЗІБРАНІ ФАКТИ ІЗ СЕРЕДОВИЩА:\nПоки що немає зібраних фактів.\n\nІСТОРІЯ КРОКІВ ТА ПОМИЛОК:\n- Кроків ще не було.\n\nОбери наступну дію у JSON.",
+      "decision": {
+        "action": "lookup_refactoring",
+        "arguments": {
+          "technique": "extract_method"
+        },
+        "decision_summary": "Починаємо збір інформації з каталогу рефакторингу для першого згаданого прийому Extract Method відповідно до правил."
+      },
+      "validation_ok": true,
+      "validation_error": null,
+      "action_result": "ID: extract_method\nНазва: Extract Method (Extract Function)\nКатегорія: Composing Methods\nПроблема (коли застосовувати): Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\nМеханіка виконання: Створити новий метод із назвою, що розкриває намір коду, перенести туди виділений фрагмент і передати локальні змінні як параметри.\nЗворотний прийом: inline_method"
+    },
+    {
+      "step": 2,
+      "llm_calls_used": 2,
+      "observation_in": "ЦІЛЬ КОРИСТУВАЧА: Порівняй Extract Method, Move Method і Introduce Parameter Object\nПОТОЧНИЙ КРОК: 2 із 6 (викликів LLM: 1/8)\n\nЗІБРАНІ ФАКТИ ІЗ СЕРЕДОВИЩА:\n[lookup_refactoring:extract_method]\nID: extract_method\nНазва: Extract Method (Extract Function)\nКатегорія: Composing Methods\nПроблема (коли застосовувати): Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\nМеханіка виконання: Створити новий метод із назвою, що розкриває намір коду, перенести туди виділений фрагмент і передати локальні змінні як параметри.\nЗворотний прийом: inline_method\n\nІСТОРІЯ КРОКІВ ТА ПОМИЛОК:\n- Крок 1: Виконано lookup_refactoring({'technique': 'extract_method'}) -> отримано результат (392 символів).\n\nОбери наступну дію у JSON.",
+      "decision": {
+        "action": "lookup_refactoring",
+        "arguments": {
+          "technique": "move_method"
+        },
+        "decision_summary": "Потрібно отримати інформацію про прийом Move Method для подальшого порівняння згідно з ціллю користувача."
+      },
+      "validation_ok": true,
+      "validation_error": null,
+      "action_result": "ID: move_method\nНазва: Move Method (Move Function)\nКатегорія: Moving Features\nПроблема (коли застосовувати): Метод частіше звертається до полів і методів іншого класу, ніж до класу, у якому він оголошений (запах Feature Envy).\nМеханіка виконання: Оголосити метод у цільовому класі, перенести тіло з передачею потрібного контексту та делегувати виклик зі старого класу.\nЗворотний прийом: move_method"
+    },
+    {
+      "step": 3,
+      "llm_calls_used": 3,
+      "observation_in": "ЦІЛЬ КОРИСТУВАЧА: Порівняй Extract Method, Move Method і Introduce Parameter Object\nПОТОЧНИЙ КРОК: 3 із 6 (викликів LLM: 2/8)\n\nЗІБРАНІ ФАКТИ ІЗ СЕРЕДОВИЩА:\n[lookup_refactoring:extract_method]\nID: extract_method\nНазва: Extract Method (Extract Function)\nКатегорія: Composing Methods\nПроблема (коли застосовувати): Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\nМеханіка виконання: Створити новий метод із назвою, що розкриває намір коду, перенести туди виділений фрагмент і передати локальні змінні як параметри.\nЗворотний прийом: inline_method\n\n[lookup_refactoring:move_method]\nID: move_method\nНазва: Move Method (Move Function)\nКатегорія: Moving Features\nПроблема (коли застосовувати): Метод частіше звертається до полів і методів іншого класу, ніж до класу, у якому він оголошений (запах Feature Envy).\nМеханіка виконання: Оголосити метод у цільовому класі, перенести тіло з передачею потрібного контексту та делегувати виклик зі старого класу.\nЗворотний прийом: move_method\n\nІСТОРІЯ КРОКІВ ТА ПОМИЛОК:\n- Крок 1: Виконано lookup_refactoring({'technique': 'extract_method'}) -> отримано результат (392 символів).\n- Крок 2: Виконано lookup_refactoring({'technique': 'move_method'}) -> отримано результат (398 символів).\n\nОбери наступну дію у JSON.",
+      "decision": {
+        "action": "lookup_refactoring",
+        "arguments": {
+          "technique": "introduce_parameter_object"
+        },
+        "decision_summary": "Потрібно отримати опис прийому introduce_parameter_object перед порівнянням, оскільки ми ще не робили для нього lookup_refactoring."
+      },
+      "validation_ok": true,
+      "validation_error": null,
+      "action_result": "ID: introduce_parameter_object\nНазва: Introduce Parameter Object\nКатегорія: Data Clumps / Encapsulation\nПроблема (коли застосовувати): Група параметрів постійно передається разом у кілька методів або функцій (запах Data Clumps).\nМеханіка виконання: Створити окремий клас або структуру даних (DTO/record) для об'єднання групи параметрів і замінити ними список аргументів.\nЗворотний прийом: preserve_whole_object_or_inline_class"
+    },
+    {
+      "step": 4,
+      "llm_calls_used": 4,
+      "observation_in": "ЦІЛЬ КОРИСТУВАЧА: Порівняй Extract Method, Move Method і Introduce Parameter Object\nПОТОЧНИЙ КРОК: 4 із 6 (викликів LLM: 3/8)\n\nЗІБРАНІ ФАКТИ ІЗ СЕРЕДОВИЩА:\n[lookup_refactoring:extract_method]\nID: extract_method\nНазва: Extract Method (Extract Function)\nКатегорія: Composing Methods\nПроблема (коли застосовувати): Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\nМеханіка виконання: Створити новий метод із назвою, що розкриває намір коду, перенести туди виділений фрагмент і передати локальні змінні як параметри.\nЗворотний прийом: inline_method\n\n[lookup_refactoring:move_method]\nID: move_method\nНазва: Move Method (Move Function)\nКатегорія: Moving Features\nПроблема (коли застосовувати): Метод частіше звертається до полів і методів іншого класу, ніж до класу, у якому він оголошений (запах Feature Envy).\nМеханіка виконання: Оголосити метод у цільовому класі, перенести тіло з передачею потрібного контексту та делегувати виклик зі старого класу.\nЗворотний прийом: move_method\n\n[lookup_refactoring:introduce_parameter_object]\nID: introduce_parameter_object\nНазва: Introduce Parameter Object\nКатегорія: Data Clumps / Encapsulation\nПроблема (коли застосовувати): Група параметрів постійно передається разом у кілька методів або функцій (запах Data Clumps).\nМеханіка виконання: Створити окремий клас або структуру даних (DTO/record) для об'єднання групи параметрів і замінити ними список аргументів.\nЗворотний прийом: preserve_whole_object_or_inline_class\n\nІСТОРІЯ КРОКІВ ТА ПОМИЛОК:\n- Крок 1: Виконано lookup_refactoring({'technique': 'extract_method'}) -> отримано результат (392 символів).\n- Крок 2: Виконано lookup_refactoring({'technique': 'move_method'}) -> отримано результат (398 символів).\n- Крок 3: Виконано lookup_refactoring({'technique': 'introduce_parameter_object'}) -> отримано результат (426 символів).\n\nОбери наступну дію у JSON.",
+      "decision": {
+        "action": "finish",
+        "arguments": {
+          "answer": "Порівняння трьох прийомів рефакторингу за каталогом М. Фаулера:\n\n1. Extract Method (категорія: Composing Methods)\n- Проблема: Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\n- Механіка: Створення нового методу із виділеним фрагментом коду та передача локальних змінних як параметрів.\n\n2. Move Method (категорія: Moving Features)\n- Проблема: Метод частіше звертається до полів і методів іншого класу, ніж до власного (Feature Envy).\n- Механіка: Перенесення методу до цільового класу з організацією контексту та делегуванням виклику.\n\n3. Introduce Parameter Object (категорія: Data Clumps / Encapsulation)\n- Проблема: Група параметрів постійно передається разом у кілька методів (Data Clumps).\n- Механіка: Створення окремого класу/структури для об'єднання цих параметрів в один об'єкт."
+        },
+        "decision_summary": "Усю необхідну інформацію про всі три прийоми рефакторингу зібрано з каталогу, можна формувати фінальну порівняльну відповідь."
+      },
+      "validation_ok": true,
+      "validation_error": null,
+      "action_result": "FINISHED"
+    }
+  ],
+  "done": true,
+  "final_answer": "Порівняння трьох прийомів рефакторингу за каталогом М. Фаулера:\n\n1. Extract Method (категорія: Composing Methods)\n- Проблема: Фрагмент коду всередині довгого методу можна згрупувати разом і пояснити окремою назвою.\n- Механіка: Створення нового методу із виділеним фрагментом коду та передача локальних змінних як параметрів.\n\n2. Move Method (категорія: Moving Features)\n- Проблема: Метод частіше звертається до полів і методів іншого класу, ніж до власного (Feature Envy).\n- Механіка: Перенесення методу до цільового класу з організацією контексту та делегуванням виклику.\n\n3. Introduce Parameter Object (категорія: Data Clumps / Encapsulation)\n- Проблема: Група параметрів постійно передається разом у кілька методів (Data Clumps).\n- Механіка: Створення окремого класу/структури для об'єднання цих параметрів в один об'єкт.",
+  "stop_reason": "finish"
+}
