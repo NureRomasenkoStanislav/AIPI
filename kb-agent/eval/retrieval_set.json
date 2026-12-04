@@ -1,0 +1,74 @@
+[
+  {
+    "id": "q01",
+    "query": "Що таке принцип єдиної відповідальності SOLID?",
+    "in_kb": true,
+    "expected_notes": ["Single Responsibility Principle"]
+  },
+  {
+    "id": "q02",
+    "query": "Як принцип відкритості/закритості пов'язаний із поліморфізмом?",
+    "in_kb": true,
+    "expected_notes": ["Open-Closed Principle", "Replace Conditional with Polymorphism"]
+  },
+  {
+    "id": "q03",
+    "query": "Які вимоги висуває принцип підстановки Лісков до підкласів?",
+    "in_kb": true,
+    "expected_notes": ["Liskov Substitution Principle"]
+  },
+  {
+    "id": "q04",
+    "query": "Чому не варто змушувати клієнтів залежати від зайвих інтерфейсів?",
+    "in_kb": true,
+    "expected_notes": ["Interface Segregation Principle"]
+  },
+  {
+    "id": "q05",
+    "query": "Який рефакторинг усуває Feature Envy і який принцип SOLID він відновлює?",
+    "in_kb": true,
+    "expected_notes": ["Feature Envy", "Move Method", "Single Responsibility Principle"]
+  },
+  {
+    "id": "q06",
+    "query": "Як декомпозувати надто довгий метод і скоротити список параметрів?",
+    "in_kb": true,
+    "expected_notes": ["Long Method", "Extract Method", "Introduce Parameter Object"]
+  },
+  {
+    "id": "q07",
+    "query": "Як позбутися класу Бога (God Class) у проєкті?",
+    "in_kb": true,
+    "expected_notes": ["God Class", "Extract Class", "Move Method"]
+  },
+  {
+    "id": "q08",
+    "query": "Який прийом рефакторингу є зворотним до Inline Method?",
+    "in_kb": true,
+    "expected_notes": ["Inline Method", "Extract Method"]
+  },
+  {
+    "id": "q09",
+    "query": "Як позбутися повторюваних умовних операторів switch у коді?",
+    "in_kb": true,
+    "expected_notes": ["Switch Statements", "Replace Conditional with Polymorphism"]
+  },
+  {
+    "id": "q10",
+    "query": "Що таке цикломатична складність і які інструменти її виявляють?",
+    "in_kb": true,
+    "expected_notes": ["Цикломатична складність", "Інструменти статичного аналізу"]
+  },
+  {
+    "id": "q11",
+    "query": "Як налаштувати балансування навантаження Ingress у кластері Kubernetes?",
+    "in_kb": false,
+    "expected_notes": []
+  },
+  {
+    "id": "q12",
+    "query": "Який рецепт приготування класичного українського борщу з пампушками?",
+    "in_kb": false,
+    "expected_notes": []
+  }
+]
