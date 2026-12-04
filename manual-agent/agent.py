@@ -1,4 +1,3 @@
-"""Головний цикл ручного AI-агента: Observe -> Reason -> Act -> Evaluate."""
 
 from __future__ import annotations
 
