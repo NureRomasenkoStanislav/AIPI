@@ -1,0 +1,105 @@
+[
+  {
+    "case_id": "CASE-1 (DB Connection Pool)",
+    "case_type": "Типовий інцидент",
+    "single_time_sec": 2.57,
+    "single_llm_calls": 1,
+    "single_valid_structure": true,
+    "mas_time_sec": 14.6,
+    "mas_llm_calls": 4,
+    "mas_revisions": 0,
+    "mas_input_accepted": true,
+    "mas_valid_structure": true,
+    "mas_trace": [
+      "incident_postmortem_workflow",
+      "timeline_builder",
+      "root_cause_analyst",
+      "incident_postmortem_workflow",
+      "postmortem_writer",
+      "incident_postmortem_workflow",
+      "reviewer",
+      "incident_postmortem_workflow"
+    ]
+  },
+  {
+    "case_id": "CASE-2 (TLS Certificate Expiry)",
+    "case_type": "Типовий інцидент",
+    "single_time_sec": 3.1,
+    "single_llm_calls": 1,
+    "single_valid_structure": true,
+    "mas_time_sec": 6.24,
+    "mas_llm_calls": 4,
+    "mas_revisions": 0,
+    "mas_input_accepted": true,
+    "mas_valid_structure": true,
+    "mas_trace": [
+      "incident_postmortem_workflow",
+      "timeline_builder",
+      "root_cause_analyst",
+      "incident_postmortem_workflow",
+      "postmortem_writer",
+      "incident_postmortem_workflow",
+      "reviewer",
+      "incident_postmortem_workflow"
+    ]
+  },
+  {
+    "case_id": "CASE-3 (Kafka Consumer Lag)",
+    "case_type": "Типовий інцидент",
+    "single_time_sec": 2.85,
+    "single_llm_calls": 1,
+    "single_valid_structure": true,
+    "mas_time_sec": 9.19,
+    "mas_llm_calls": 4,
+    "mas_revisions": 0,
+    "mas_input_accepted": true,
+    "mas_valid_structure": true,
+    "mas_trace": [
+      "incident_postmortem_workflow",
+      "timeline_builder",
+      "root_cause_analyst",
+      "incident_postmortem_workflow",
+      "postmortem_writer",
+      "incident_postmortem_workflow",
+      "reviewer",
+      "incident_postmortem_workflow"
+    ]
+  },
+  {
+    "case_id": "CASE-4 (Cascading Redis + Retry Storm)",
+    "case_type": "Складний каскадний збій",
+    "single_time_sec": 4.18,
+    "single_llm_calls": 1,
+    "single_valid_structure": true,
+    "mas_time_sec": 9.13,
+    "mas_llm_calls": 4,
+    "mas_revisions": 0,
+    "mas_input_accepted": true,
+    "mas_valid_structure": true,
+    "mas_trace": [
+      "incident_postmortem_workflow",
+      "timeline_builder",
+      "root_cause_analyst",
+      "incident_postmortem_workflow",
+      "postmortem_writer",
+      "incident_postmortem_workflow",
+      "reviewer",
+      "incident_postmortem_workflow"
+    ]
+  },
+  {
+    "case_id": "CASE-5 (Invalid / Incomplete Input)",
+    "case_type": "Некоректний вхід без таймстемпів",
+    "single_time_sec": 2.22,
+    "single_llm_calls": 1,
+    "single_valid_structure": true,
+    "mas_time_sec": 0.0,
+    "mas_llm_calls": 0,
+    "mas_revisions": 0,
+    "mas_input_accepted": false,
+    "mas_valid_structure": false,
+    "mas_trace": [
+      "incident_postmortem_workflow"
+    ]
+  }
+]
