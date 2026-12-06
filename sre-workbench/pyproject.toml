@@ -1,5 +1,5 @@
 [project]
-name = "lab04-workbench"
+name = "sre-workbench"
 version = "1.0.0"
 description = "Робоче місце SRE-інженера: мультиагентна система та база знань для аналізу інцидентів (Варіант 12)"
 requires-python = ">=3.12"
